@@ -73,19 +73,6 @@ npm run dev
 
 Open **`http://localhost:5173`** (or the port Vite prints) — *not* `index.html` directly.
 
-### Demo accounts
-
-| Name | Email | Password | Status |
-|---|---|---|---|
-| Aarav Sharma | `aarav@geu.edu` | `password123` | ✅ Verified |
-| Priya Patel | `priya@geu.edu` | `password123` | ✅ Verified |
-| Rohan Gupta | `rohan@geu.edu` | `password123` | ✅ Verified |
-| Ananya Sen | `ananya@geu.edu` | `password123` | ⏳ Unverified |
-
-> 💡 Use the **Profile → Mock Peer Testing Console** to instantly swap users
-> and test the verification flow end-to-end.
-
----
 
 ## 📁 Project Structure
 
@@ -113,20 +100,6 @@ buddies/
 
 ---
 
-## 🔌 API Overview
-
-| Area | Endpoints |
-|---|---|
-| Auth | `POST /api/auth/login` · `logout` · `switch` · `GET /auth/status` |
-| Users | `POST /api/users/signup` |
-| Verification | `POST /api/verification/request` · `GET /pending` · `POST /approve` |
-| Roommates | `GET/POST /api/roommates` |
-| Travel | `GET/POST /api/travel` |
-| PGs | `GET /api/pgs` · `POST /api/pgs/:id/review` · `POST /:id/report` |
-| Messages | `GET /api/messages/chats` · `GET /chat/:uid` · `POST /send` |
-| Groups | `GET/POST /api/groups` · `/:id/join` · `/:id/leave` · `/:id/messages` |
-
----
 
 ## 🛡️ Safety Model
 
