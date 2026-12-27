@@ -44,7 +44,7 @@
 - [x] T6.1 Frontend↔backend wiring via `AppContext.jsx` (API base `localhost:5050/api`)
 - [x] T6.2 Polling-based realtime: DMs (4s notify / 3s history), groups (3s), chat history (3s)
 - [ ] T6.3 Production build verified (`npm run build` passes) — done ad-hoc, keep green
-- [ ] T6.4 End-to-end smoke test of every flow on fresh `mock_db.json`
+- [~] T6.4 End-to-end smoke test of every flow on fresh `mock_db.json` (API smoke test passed 2026-12-27: login, roommates, travel, pgs, groups, chats all OK; full UI mutation flows still pending)
 - [ ] T6.5 README/run instructions for the repo root (how to start backend + frontend)
 
 ## Phase 7: Hardening & Fixes — [ ] Not Started

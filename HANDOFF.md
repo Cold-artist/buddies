@@ -10,11 +10,11 @@
 - **Current phase:** Phase 6 — Integration & Polish (DEVELOPMENT_PLAN.md).
 - **Overall completion:** ~85%. All core features (Phases 1–5) implemented and
   verified working locally.
-- **Current working task:** T6.4 — end-to-end smoke test on fresh `mock_db.json`
-  (next recommended task; see §4).
-- **Last completed task:** Documentation system established (PRD/PLAN/HANDOFF/
-  DECISIONS created) by Devin on 2026-12-27; app verified running
-  (backend :5050, frontend :5174, build passes).
+- **Current working task:** T6.4 — finish end-to-end smoke test (mutation flows:
+  signup, verification approvals, posting, DM send, group message, PG review).
+- **Last completed task:** Documentation system established; git repo initialized
+  INSIDE `buddies/` with initial commit `045d21d` (the outer repo at `C:\Users\shubh`
+  is the user's home dir — do NOT commit there); API smoke test passed.
 
 ## 2. Completed Work
 
@@ -95,8 +95,10 @@ instructions, then Phase 7 hardening (T7.1 password hashing is highest value).
 - Demo accounts: `aarav@geu.edu` / `priya@geu.edu` / `rohan@geu.edu` /
   `ananya@geu.edu`, password `password123` (user_1..user_4; user_4 unverified).
 - Safety rules are intentional product requirements — do NOT remove them.
-- Git: repo initialized (`main` branch) but **no commits yet** — first commit
-  pending; preserve all existing files.
+- Git: repo lives at `buddies/.git` (branch `main`, initial commit `045d21d`).
+  `.gitignore` excludes node_modules, dist, venv, __pycache__. `mock_db.json` IS
+  tracked (it holds live demo state). The parent `C:\Users\shubh` is ALSO a git
+  repo — never run git commands there; always work inside `buddies/`.
 
 ## 6. Known Issues and Blockers
 
@@ -117,4 +119,4 @@ instructions, then Phase 7 hardening (T7.1 password hashing is highest value).
 
 | Date | Agent | Work done |
 |---|---|---|
-| 2026-12-27 | Devin (SWE-2) | Full project inspection; verified build/backend/dev-server all working; created PRD.md, DEVELOPMENT_PLAN.md, HANDOFF.md, DECISIONS.md; fixed user's "blank page" issue (index.html needs dev server). No app code changed. |
+| 2026-12-27 | Devin (SWE-2) | Full project inspection; verified build/backend/dev-server all working; created PRD.md, DEVELOPMENT_PLAN.md, HANDOFF.md, DECISIONS.md; fixed user's "blank page" issue (index.html needs dev server); initialized git repo in buddies/ + initial commit; API smoke test passed (login/roommates/travel/pgs/groups/chats). No app code changed. |
