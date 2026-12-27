@@ -95,10 +95,12 @@ instructions, then Phase 7 hardening (T7.1 password hashing is highest value).
 - Demo accounts: `aarav@geu.edu` / `priya@geu.edu` / `rohan@geu.edu` /
   `ananya@geu.edu`, password `password123` (user_1..user_4; user_4 unverified).
 - Safety rules are intentional product requirements — do NOT remove them.
-- Git: repo lives at `buddies/.git` (branch `main`, initial commit `045d21d`).
-  `.gitignore` excludes node_modules, dist, venv, __pycache__. `mock_db.json` IS
-  tracked (it holds live demo state). The parent `C:\Users\shubh` is ALSO a git
-  repo — never run git commands there; always work inside `buddies/`.
+- Git: repo lives at `buddies/.git` (branch `main`). Remote `origin` =
+  `https://github.com/Cold-artist/buddies.git` (pushed 2026-12-27; remote had a
+  README-only initial commit which was rebased under ours). `.gitignore` excludes
+  node_modules, dist, venv, __pycache__. `mock_db.json` IS tracked (live demo
+  state). The parent `C:\Users\shubh` is ALSO a git repo — never run git
+  commands there; always work inside `buddies/`.
 
 ## 6. Known Issues and Blockers
 
