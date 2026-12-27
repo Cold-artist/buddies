@@ -1,0 +1,17 @@
+{
+  "short_name": "BuddyConnect",
+  "name": "BuddyConnect: Stay, Commute, Connect",
+  "description": "A trusted, college-only platform for finding roommates, commute buddies, and nearby stays.",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#f7f9fb",
+  "theme_color": "#1e56a0",
+  "display": "standalone",
+  "orientation": "portrait"
+}
