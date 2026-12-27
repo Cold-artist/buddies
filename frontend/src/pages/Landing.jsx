@@ -5,7 +5,6 @@ import {
   GraduationCap, 
   Building2, 
   AlertCircle, 
-  Network, 
   ArrowRight, 
   UserPlus, 
   LogIn, 
@@ -18,6 +17,7 @@ import {
   Eye, 
   EyeOff 
 } from 'lucide-react';
+import Logo from '../components/Logo';
 
 export default function Landing({ onLoginSuccess }) {
   const { allUsers, switchUser, signupUser, loginUser } = useApp();
@@ -140,9 +140,7 @@ export default function Landing({ onLoginSuccess }) {
           
           {/* Brand Header */}
           <div className="flex flex-col items-center text-center space-y-2 mt-6">
-            <div className="p-3 bg-gradient-to-r from-blue-500 to-indigo-600 text-white rounded-3xl shadow-lg shadow-blue-500/25 rotate-12 flex items-center justify-center animate-bounce">
-              <Network size={24} className="rotate-33" />
-            </div>
+            <Logo size={72} className="animate-bounce drop-shadow-xl" />
             <div className="space-y-1">
               <h1 className="text-2xl font-extrabold text-slate-900 tracking-tight">BuddyConnect</h1>
               <p className="text-slate-500 text-[10px] font-bold uppercase tracking-widest">

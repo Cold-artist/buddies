@@ -8,7 +8,8 @@ import Profile from './pages/Profile';
 import Landing from './pages/Landing';
 import ConversationsDrawer from './components/ConversationsDrawer';
 import DirectChatModal from './components/DirectChatModal';
-import { Home, Users, Navigation, Building2, User, HelpCircle, Network, MessageSquare, X, Bell } from 'lucide-react';
+import Logo from './components/Logo';
+import { Home, Users, Navigation, Building2, User, HelpCircle, MessageSquare, X, Bell } from 'lucide-react';
 
 function AppShell() {
   const [activeTab, setActiveTab] = useState('home');
@@ -121,9 +122,7 @@ function AppShell() {
         {/* Top Header Bar */}
         <header className="bg-white border-b border-slate-50 px-5 py-4 flex items-center justify-between sticky top-0 z-30">
           <div className="flex items-center gap-2">
-            <div className="p-2 bg-brand-blue text-white rounded-2xl shadow-md shadow-brand-blue/15">
-              <Network size={20} className="rotate-45" />
-            </div>
+            <Logo size={38} className="rounded-2xl shadow-md shadow-brand-blue/20" />
             <div>
               <span className="font-extrabold text-slate-800 text-base tracking-tight block">BuddyConnect</span>
               {currentUser && (
