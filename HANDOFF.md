@@ -102,6 +102,17 @@ instructions, then Phase 7 hardening (T7.1 password hashing is highest value).
   state). The parent `C:\Users\shubh` is ALSO a git repo — never run git
   commands there; always work inside `buddies/`.
 
+## 5b. Secrets & Env Safety (added 2026-12-27)
+
+- Root `.gitignore` now blocks `.env`, `.env.*` (except `.env.example`),
+  `*.pem`, `*.key`, `*.p12`, `service-account*.json`, `firebase-adminsdk*.json`,
+  `secrets.json`, `credentials.json`.
+- `backend/.env.example` documents `PORT` (+ future `GOOGLE_APPLICATION_CREDENTIALS`).
+- `frontend/.env.example` documents `VITE_API_BASE_URL` (Vite auto-loads `.env`).
+- No real secrets exist in the repo; only demo seed passwords in `mock_db.json`
+  (intentional, documented in PRD §10/DECISIONS D3).
+- venv/node_modules/dist were never tracked (verified via `git ls-files`).
+
 ## 6. Known Issues and Blockers
 
 - **Plaintext passwords** stored in mock_db.json (D3) — tech debt, Phase 7 T7.1.

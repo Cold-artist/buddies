@@ -1,5 +1,27 @@
+# Dependencies
 node_modules/
 dist/
+backend/venv/
 __pycache__/
 *.pyc
-backend/venv/
+
+# Environment & secrets — NEVER commit real values
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+service-account*.json
+firebase-adminsdk*.json
+*serviceAccount*.json
+secrets.json
+credentials.json
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
