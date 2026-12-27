@@ -128,7 +128,7 @@ export default function Landing({ onLoginSuccess }) {
       <div 
         className="w-full max-w-md min-h-screen md:min-h-[850px] md:h-[92vh] md:rounded-[48px] bg-slate-100 shadow-2xl flex flex-col relative overflow-hidden bg-cover bg-center border border-slate-200 md:scale-95 lg:scale-100 transition-all duration-300"
         style={{
-          backgroundImage: `linear-gradient(rgba(255, 255, 255, 0.25), rgba(255, 255, 255, 0.55)), url('/themed_landing_bg.png')`
+          backgroundImage: `linear-gradient(rgba(255, 255, 255, 0.35), rgba(255, 255, 255, 0.65)), url('/campus_students.jpg')`
         }}
       >
         {/* Soft Welcoming Ambient Pastel Lighting Orbs */}
